@@ -44,7 +44,7 @@ pipeline {
                 dir('app') {
                     sh '''
                         echo "Installing npm dependencies..."
-                        npm ci
+                        npm install
                         echo "Dependencies installed successfully!"
                     '''
                 }

@@ -7,7 +7,7 @@ WORKDIR /app
 COPY app/package*.json ./
 
 # Install dependencies
-RUN npm ci --only=production && npm cache clean --force
+RUN npm install --only=production && npm cache clean --force
 
 # Copy application source
 COPY app/ ./
@@ -24,7 +24,7 @@ WORKDIR /app
 COPY app/package*.json ./
 
 # Install only production dependencies
-RUN npm ci --only=production && npm cache clean --force
+RUN npm install --only=production && npm cache clean --force
 
 # Copy built application from build stage
 COPY --from=build /app/build ./build

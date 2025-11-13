@@ -25,7 +25,7 @@ echo ""
 # Stage 2: Install Dependencies
 echo -e "${YELLOW}Stage 2: Install Dependencies${NC}"
 cd app
-npm ci
+npm install
 echo -e "${GREEN}✓ Dependencies installed${NC}"
 echo ""
 
